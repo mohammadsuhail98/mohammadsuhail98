@@ -28,14 +28,6 @@
 
 A forensic analysis platform built for my Master's thesis: an iOS app backed by a Java server.
 
-```mermaid
-flowchart LR
-  A["📱 Autopsy-ios<br/>SwiftUI · MVVM"] -->|requests| B["⚙️ Autopsy-backend<br/>Spring Boot · Java"]
-  B --> C[("PostgreSQL")]
-  B --> D[("SQLite")]
-  B --> E["Sleuth Kit (TSK)"]
-```
-
 - [**Autopsy-ios**](https://github.com/mohammadsuhail98/Autopsy-ios): SwiftUI app to manage cases and data sources such as disk images, analyze EXIF metadata, review results and view geolocation data.
 - [**Autopsy-backend**](https://github.com/mohammadsuhail98/Autopsy-backend): Spring Boot server with a modular, layered and testable architecture that runs the forensic operations.
 
